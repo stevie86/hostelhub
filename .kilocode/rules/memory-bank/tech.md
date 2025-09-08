@@ -1,0 +1,6 @@
+- **Framework:** Next.js 14+ (App Router)
+- **Language:** TypeScript
+- **Styling:** Tailwind CSS
+- **UI Components:** Shadcn UI
+- **Deployment:** Vercel
+- **Package Manager:** npm

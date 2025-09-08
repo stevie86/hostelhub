@@ -1,0 +1,1 @@
+This is a new project, initialized on September 8, 2025. We are building an MVP to validate the core concept with a small group of Lisbon-based hostels. The development workflow integrates Linear for project management, GitHub Spec-kit for planning, and Kilocode for AI-assisted coding.

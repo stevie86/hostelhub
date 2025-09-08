@@ -1,0 +1,1 @@
+We are using a monorepo-like pattern, with the primary application code located under the `apps/channel-insight/` directory. The application will be a Next.js web app deployed as an independent project on Vercel. For the MVP, there is no database; data persistence is handled via CSV import and stored in-memory for the user session.

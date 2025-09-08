@@ -1,0 +1,1 @@
+This product is for hostel owners and managers in Lisbon. It solves the problem of managing room availability across multiple booking platforms (like Booking.com, Hostelworld, Expedia) by providing a single, unified dashboard. The MVP focuses on displaying room data and allowing owners to import their current room setup via a CSV file.
